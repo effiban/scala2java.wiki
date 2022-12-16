@@ -1,5 +1,3 @@
-### Usage Guide
-
 The tool receives one or more Scala source files and translates them one by one to Java.  
 The output can either be printed to the console or save to a given directory.  
 In the second case, each Scala file will be translated into a corresponding file with the same name and a **.java** suffix
