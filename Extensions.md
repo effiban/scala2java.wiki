@@ -36,7 +36,9 @@ Referring to the [Usage Guide](https://github.com/effiban/scala2java/wiki/Usage-
     - Append `-cp <jar>` to the original command, where `<jar>` is the full path to the extension jar.
   - If you choose [Option 2 - SDK](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-2---sdk-currently-supports-only-one-file-at-a-time) - simply add it as a runtime dependency to your project.
 
-**Warning / Disclaimer**: Scala2Java does not perform any validations that extensions "play" nicely with each other. If you run the tool with multiple extensions, and they try to manipulate the same language elements - you may get unexpected/unpredictable results.  
+## Working with multiple extensions
+Scala2Java can support any number of extensions deployed at the same time. All extensions will be applied, in encounter order, to all relevant language elements.  
+**Warning**: The tool does not perform any validations that extensions "play" nicely with each other. If you run the tool with multiple extensions, and they try to manipulate the same language elements - you may get unexpected/unpredictable results.  
 Please be aware and make sure you understand the consequences of combining extensions!
 
 
