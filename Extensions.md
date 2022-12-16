@@ -8,7 +8,7 @@ The extension SPI includes hooks that can be implemented to override / enhance t
 To create a new extension, follow these steps:
 1. Create a Scala library project with a dependency on the Scala2Java SPI artifact:  
   Group: **io.github.effiban**  
-  Artifact: **scala2java-spi_2.13**
+  Artifact: **scala2java-spi_2.13**  
 1. Implement [Scala2JavaExtension](https://github.com/effiban/scala2java/blob/master/scala2java-spi/src/main/scala/io/github/effiban/scala2java/spi/Scala2JavaExtension.scala) (see the ScalaDoc in there for more details)
 1. Make your implementation _discoverable_ by a [ServiceLoader](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/ServiceLoader.html).  
 There are several ways to do this (explained in  the link).  
