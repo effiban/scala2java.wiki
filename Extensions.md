@@ -13,7 +13,7 @@ To create a new extension, follow these steps:
 1. Make your implementation _discoverable_ by a [ServiceLoader](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/ServiceLoader.html).  
 There are several ways to do this (explained in  the link).  
 One way is to add a file to the `META-INF/services` folder to your project jar, as follows:
-    - File name is the fully-qualified name iof the extension interface, i.e. `io.github.effiban.scala2java.spi.Scala2JavaExtension`
+    - File name is the fully-qualified name iof the extension interface, which is: `io.github.effiban.scala2java.spi.Scala2JavaExtension`
     - File contents is a single line with the fully-qualified name of your implementation class
 1. Create and publish the project jar
 
