@@ -9,9 +9,9 @@ In the future I plan to add an IntelliJ plugin as well.
 
 1. Download the executable jar which is the one with the **-all** suffix 
 1. To generate output to the console:  
-   ```java -jar scala2java_2.13-<version>-all.jar MyClass1.scala MyClass2.scala```  
+   ```java -jar scala2java_2.13-core-<version>-all.jar MyClass1.scala MyClass2.scala```  
 1. To generate output to a directory:  
-   ```java -jar scala2java_2.13-<version>-all.jar --outDir=myDir  MyClass.scala MyClass2.scala```
+   ```java -jar scala2java_2.13-core-<version>-all.jar --outDir=myDir  MyClass.scala MyClass2.scala```
 
 ## Option 2 - SDK _(currently supports only one file at a time)_
 
