@@ -1,0 +1,29 @@
+## Overview
+Scala and Java both have a rich ecosystem of frameworks. Many of these frameworks come in different 'flavors' per-language, supporting both Scala and Java among others.  
+When translating code of a typical project from Scala to Java, the basic support provided by the tool will not be enough to handle such frameworks, which have custom types, annotations, and more. On the other hand, trying to incorporate all of these in the core tool is obviously impractical.
+To resolve this, Scala2Java provides an SPI for dynamic _extensions_ (plugins) - that can be added to the tool at runtime.  
+The extension SPI includes hooks that can be implemented to override / enhance the way certain language elements are translated into Java.
+
+## Creating a new extension
+To create a new extension, follow these steps:
+1. Create a Scala library project with a dependency on the Scala2Java SPI artifact:  
+  Group: **io.github.effiban**  
+  Artifact: **scala2java-spi_2.13**
+1. Implement [Scala2JavaExtension](https://github.com/effiban/scala2java/blob/master/scala2java-spi/src/main/scala/io/github/effiban/scala2java/spi/Scala2JavaExtension.scala) (see the ScalaDoc in there for more details)
+1. Make your implementation _discoverable_ by a [ServiceLoader](https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/ServiceLoader.html).  
+There are several ways to do this (explained in  the link).  
+One way is to add a file to the `META-INF/services` folder to your project jar, as follows:
+    - File name is the fully-qualified name iof the extension interface, i.e. `io.github.effiban.scala2java.spi.Scala2JavaExtension`
+    - File contents is a single line with the fully-qualified name of your implementation class
+1. Create and publish the project jar
+
+## Deploying an extension
+To deploy and activate an extension (whether developed by you or someone else), all you have to do is add it as a runtime dependency!  
+Referring to the [Usage Guide](https://github.com/effiban/scala2java/wiki/Usage-Guide), you can do it as follows:
+  - If you choose [Option 1 - CLI](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-1---cli-tool):
+    - Download the extension jar (unless it's yours and you have a local copy)
+    - Append `-cp <jar>` to the original command, where _<jar>_ is the full path to the extension jar
+  - If you choose [Option 2 - SDK](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-2---sdk-currently-supports-only-one-file-at-a-time) - simply add it as a runtime dependency to your project.
+
+## Examples
+Coming soon! 
