@@ -1,3 +1,5 @@
+
+## Basic Syntax
 Scala2Java is able to translate all the basic Scala syntax into equivalent Java. Here is a partial list: 
 - Class/method/variable definitions
 - Method invocations
@@ -6,7 +8,8 @@ Scala2Java is able to translate all the basic Scala syntax into equivalent Java.
 - Generic types 
 - Annotations  
   
-It is also able to rewrite some language constructs which are supported differently or completely unsupported in Java such as:  
+## Rewrites of advanced constructs
+Scala2Java is also able to rewrite some language constructs which are supported differently or completely unsupported in Java such as:  
 - Primary constructors
 - Adding the 'return' keyword
 - 'for' comprehension
