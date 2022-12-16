@@ -17,8 +17,18 @@ One way is to add a file to the `META-INF/services` folder to your project jar, 
     - File conmtains a single line with the fully-qualified name of your implementation class
 1. Create and publish the project jar
 
+## Testing an extension
+To test your new extension - you can simply deploy and run it as explained in the next section.  
+However, during development you will (hopefully) want to write self-contained tests of the extension.  
+To facilitate this, Scala2Java provides the following test utilities artifact which can be added to the test dependencies of your project:
+  - Group: **io.github.effiban**  
+  - Artifact: **scala2java-test-utils_2.13**
+The utilities include:
+  - Custom Mockito and ScalaTest matchers for working with ScalaMeta objects
+  - An [IntegrationTestRunner](https://github.com/effiban/scala2java/blob/master/scala2java-test-utils/src/main/scala/io/github/effiban/scala2java/test/utils/integration/runner/IntegrationTestRunner.scala), which lets you easily create a large number of end-to-end tests for the various scenarios you may need.  The runner will automatically invoke the tool and all you have to do is prepare the test data (see the ScalaDoc there for more details).
+
 ## Deploying an extension
-To deploy and activate an extension (whether developed by you or someone else), all you have to do is add it as a runtime dependency!  
+To deploy and activate an extension (whether created by you or someone else), all you have to do is add it as a runtime dependency!  
 Referring to the [Usage Guide](https://github.com/effiban/scala2java/wiki/Usage-Guide), you can do it as follows:
   - If you choose [Option 1 - CLI](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-1---cli-tool):
     - Download the extension jar (unless it's yours and you have a local copy)
