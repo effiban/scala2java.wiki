@@ -1,6 +1,6 @@
 ## Overview
 Scala and Java both have a rich ecosystem of frameworks. Many of these frameworks come in different 'flavors' per-language, supporting both Scala and Java among others.  
-When translating code of a typical project from Scala to Java, the basic support provided by the tool will not be enough to handle such frameworks, which have custom types, annotations, and more. On the other hand, trying to incorporate all of these in the core tool is obviously impractical.
+When translating code of a typical project from Scala to Java, the basic support provided by the tool will not be enough to handle such frameworks, which have custom types, annotations, and more. On the other hand, trying to incorporate all of these in the core tool is obviously impractical.  
 To resolve this, Scala2Java provides an SPI for dynamic _extensions_ (plugins) - that can be added to the tool at runtime.  
 The extension SPI includes hooks that can be implemented to override / enhance the way certain language elements are translated into Java.
 
