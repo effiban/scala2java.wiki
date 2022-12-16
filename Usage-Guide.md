@@ -5,7 +5,7 @@ In the second case, each Scala file will be translated into a corresponding file
 There are currently two options for running the tool, as a CLI and as an SDK. 
 In the future I plan to add an IntelliJ plugin as well.  
 
-**Option 1 - CLI tool** 
+## Option 1 - CLI tool
 
 1. Download the executable jar which is the one with the **-all** suffix 
 1. To generate output to the console:  
@@ -13,7 +13,7 @@ In the future I plan to add an IntelliJ plugin as well.
 1. To generate output to a directory:  
    ```java -jar scala2java_2.13-<version>-all.jar --outDir=myDir  MyClass.scala MyClass2.scala```
 
-**Option 2 - SDK _(currently supports only one file at a time)_**
+## Option 2 - SDK _(currently supports only one file at a time)_
 
 1. Add the scala2java dependency to your project
 
