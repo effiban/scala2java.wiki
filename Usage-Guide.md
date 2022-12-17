@@ -35,7 +35,6 @@ Some of the types that Scala2Java will translate into are:
 - From JOOL:
   - Seq
   - Tuple
-  - Tuple#
   - Function#
 - From VAVR:
   - Either
