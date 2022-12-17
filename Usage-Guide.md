@@ -44,8 +44,8 @@ Some of the types that Scala2Java will translate into are:
 ## Running the tool
 
 Scala2Java is published to Maven central at these coordinates (also given in the README):  
-**Group: io.github.effiban**  
-**Artifact: scala2java-core_2.13**  
+Group: **io.github.effiban**  
+Artifact: **scala2java-core_2.13**  
 
 The tool receives one or more Scala source files and translates them one by one to Java.  
 The output can either be printed to the console or save to a given directory.  
