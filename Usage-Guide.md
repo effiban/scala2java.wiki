@@ -64,7 +64,7 @@ In the future, I plan to add an IntelliJ plugin as well.
 
 ### Option 2 - SDK _(currently supports only one file at a time)_
 
-1. Add the scala2java dependency to your project
+1. Add the **scala2java-core** dependency to your project
 
 2. To generate output to the console (Scala example)
    ```scala
