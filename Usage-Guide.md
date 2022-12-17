@@ -33,7 +33,6 @@ If your project doesn't already have these dependencies, and it can support them
 
 Some of the types that Scala2Java will translate into are:
 - From JOOL:
-  - Seq
   - Tuple
   - Function#
 - From VAVR:
