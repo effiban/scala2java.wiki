@@ -43,6 +43,10 @@ Some of the types that Scala2Java will translate into are:
 
 ## Running the tool
 
+The tool is published to Maven central at these coordinates (also given in the README):
+**Group**: io.github.effiban
+**Artifact**: scala2java-core_2.13
+
 The tool receives one or more Scala source files and translates them one by one to Java.  
 The output can either be printed to the console or save to a given directory.  
 In the second case, each Scala file will be translated into a corresponding file with the same name and a **.java** suffix
@@ -52,7 +56,7 @@ In the future, I plan to add an IntelliJ plugin as well.
 
 ### Option 1 - CLI
 
-1. Download the executable jar (see Maven Central coordinates in the README) - which is the one with the **-all** suffix 
+1. Download the executable jar - which is the one with the **-all** suffix 
 1. To generate output to the console:  
    ```java -jar scala2java-core_2.13-<version>-all.jar MyClass1.scala MyClass2.scala```  
 1. To generate output to a directory:  
