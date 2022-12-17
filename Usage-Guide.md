@@ -43,7 +43,7 @@ Some of the types that Scala2Java will translate into are:
 
 ## Running the tool
 
-Scala2Java is published to Maven central at these coordinates (also given in the README):  
+Scala2Java is published to Maven Central at these coordinates (also given in the README):  
 Group: **io.github.effiban**  
 Artifact: **scala2java-core_2.13**  
 
