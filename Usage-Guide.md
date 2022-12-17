@@ -25,7 +25,7 @@ Examples of this:
 
 **NOTE**: If you work in IntelliJ, the Scala plugin has support for automatic desugaring by right-clicking in the editor (or Ctrl+Alt+D).
 However, be careful with this - there are lots of configurable options, and sometimes the code produced is not so readable and would actually make things more difficult for the tool.
-You may want to try an iterative approach where you run the tool several times and use the de-sugaring to help fix its mistakes.
+You may want to try an iterative approach where you run the tool several times and use the desugaring to help fix its mistakes.
 
 ### Adding JOOL and VAVR dependencies
 Scala has more extensive support for functional programming than Java, and some of the relevant types and methods cannot be easily translated into Java. In order to avoid extra complexity, Scala2Java will translate some of these into the equivalents from the [JOOL (Jooq Lambda)](https://github.com/jOOQ/jOOL) and [VAVR](https://www.vavr.io/) frameworks.  
