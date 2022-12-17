@@ -52,7 +52,7 @@ In the future, I plan to add an IntelliJ plugin as well.
 
 ### Option 1 - CLI
 
-1. Download the executable jar which is the one with the **-all** suffix 
+1. Download the executable jar (see Maven Central coordinates in the README) - which is the one with the **-all** suffix 
 1. To generate output to the console:  
    ```java -jar scala2java-core_2.13-<version>-all.jar MyClass1.scala MyClass2.scala```  
 1. To generate output to a directory:  
