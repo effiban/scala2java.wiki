@@ -43,5 +43,5 @@ Scala2Java can support any number of extensions deployed at the same time. All e
 Please be aware and make sure you understand the consequences of combining extensions!
 
 
-## Examples
-Coming soon! 
+## Known Extensions
+[Mockito Extension](https://github.com/effiban/scala2javaext-mockito)
