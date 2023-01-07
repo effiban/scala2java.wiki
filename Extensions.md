@@ -34,7 +34,9 @@ To deploy and activate an extension (whether created by you or someone else), al
 Referring to the [Usage Guide](https://github.com/effiban/scala2java/wiki/Usage-Guide), you can do it as follows:
   - If you choose [Option 1 - CLI](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-1---cli-tool):
     - Download the extension jar (unless it's yours and you have a local copy)
-    - Append `-cp <jar>` to the original command, where `<jar>` is the full path to the extension jar.
+    - The prefix of the original command (everything before the scala files) should change to this:  
+ `java -cp scala2java-core_2.13-<version>-all.jar:<path_to_extension_jar> io.github.effiban.scala2java.core.Scala2JavaRunner`  
+(where: _path_to_extension_jar_ is the full path to the location of the downloaded extension jar).
   - If you choose [Option 2 - SDK](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-2---sdk-currently-supports-only-one-file-at-a-time) - simply add it as a runtime dependency to your project.
 
 ## Working with multiple extensions
