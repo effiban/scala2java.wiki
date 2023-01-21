@@ -30,7 +30,7 @@ The utilities include:
   - An [IntegrationTestRunner](https://github.com/effiban/scala2java/blob/master/scala2java-test-utils/src/main/scala/io/github/effiban/scala2java/test/utils/integration/runner/IntegrationTestRunner.scala), which lets you easily create a large number of end-to-end tests for the various scenarios you may need.  The runner will automatically invoke the tool and all you have to do is prepare the test data (see the ScalaDoc there for more details).
 
 ## Deploying an extension
-To deploy and activate an extension (whether created by you or someone else), all you have to do is add it as a runtime dependency!  
+To deploy an extension (whether created by you or someone else), all you have to do is add it as a runtime dependency!  
 Referring to the [Usage Guide](https://github.com/effiban/scala2java/wiki/Usage-Guide), you can do it as follows:
   - If you choose [Option 1 - CLI](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-1---cli-tool):
     - Download the extension jar (unless it's yours and you have a local copy)
@@ -38,6 +38,13 @@ Referring to the [Usage Guide](https://github.com/effiban/scala2java/wiki/Usage-
  `java -cp scala2java-core_2.13-<version>-all.jar:<path_to_extension_jar> io.github.effiban.scala2java.core.Scala2JavaRunner`  
 (where: _path_to_extension_jar_ is the full path to the location of the downloaded extension jar).
   - If you choose [Option 2 - SDK](https://github.com/effiban/scala2java/wiki/Usage-Guide#option-2---sdk-currently-supports-only-one-file-at-a-time) - simply add it as a runtime dependency to your project.
+
+## Activating an extension
+Once an extension has been deployed, it will be activated automatically for any file which contains `Term.Select`-s (qualified names) satisfying the condition provided by `Scala2JavaExtension.shouldBeAppliedIfContains()`.  
+There might be some cases where you will want to force the activation of an extension, even if the condition is not met.  
+This could happen for example if you have a class implementing a trait, and all of the qualified names recognized by the extension are in that trait - so there is nothing left in the class for the extension to recognize and it will not be automatically applied.  
+To overcome this, you can **force** the extension to be applied by setting the system property **Scala2JavaForcedExtensions** to the class name of the extension you wish to apply. You can provide the fully-qualified name of the extension class, or any substring of it.  
+To force multiple extensions - place all of the names in the property, comma-separated.
 
 ## Working with multiple extensions
 Scala2Java can support any number of extensions deployed at the same time. All extensions will be applied, in encounter order, to all relevant language elements.  
