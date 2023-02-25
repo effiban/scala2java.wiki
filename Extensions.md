@@ -53,5 +53,5 @@ Please be aware and make sure you understand the consequences of combining exten
 
 
 ## Known Extensions
-[Mockito Extension](https://github.com/effiban/scala2javaext-mockito)
-[ScalaTest Extension](https://github.com/effiban/scala2javaext-scalatest)
+- [Mockito Extension](https://github.com/effiban/scala2javaext-mockito)
+- [ScalaTest Extension](https://github.com/effiban/scala2javaext-scalatest)
