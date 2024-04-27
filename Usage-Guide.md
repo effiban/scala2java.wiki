@@ -29,7 +29,7 @@ You may want to try an iterative approach where you run the tool several times a
 
 ### Adding JOOL and VAVR dependencies
 Scala has more extensive support for functional programming than Java, and some of the relevant types and methods cannot be easily translated into Java. In order to avoid extra complexity, Scala2Java will translate some of these into the equivalents from the [JOOL (Jooq Lambda)](https://github.com/jOOQ/jOOL) and [VAVR](https://www.vavr.io/) frameworks.  
-If your project doesn't already have these dependencies, and it can support them - it is recommended to add them in advance. If you do so, then all you will have to do is fix the imports for the relevant types after running the tool (they are not added automatically, so as not to enforce them for projects that don't want to include them).  
+If your project doesn't already have these dependencies, you must add them before running the tool.    
 
 Some of the types that Scala2Java will translate into are:
 - From JOOL:
