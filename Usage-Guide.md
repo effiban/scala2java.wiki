@@ -61,9 +61,9 @@ This will allow the tool to accurately determine imports and perform translation
 
 1. Download the executable jar - which is the one with the **-all** suffix
 1. To generate output to the console run the following command:  
-   ```java -jar scala2java-core_2.13-<version>-all.jar -cp <project_classpath>  MyClass1.scala MyClass2.scala```  
+   ```java -cp scala2java-core_2.13-<version>-all.jar:<project_classpath> io.github.effiban.scala2java.core.Scala2JavaRunner MyClass1.scala MyClass2.scala```  
 1. To generate output to a directory:  
-   ```java -jar scala2java-core_2.13-<version>-all.jar -cp <project_classpath> --outDir=myDir  MyClass.scala MyClass2.scala```
+   ```java -cp scala2java-core_2.13-<version>-all.jar:<project_classpath> io.github.effiban.scala2java.core.Scala2JavaRunner --outDir=myDir  MyClass.scala MyClass2.scala```
 
 ### Option 2 - SDK _(currently supports only one file at a time)_
 
